@@ -1,0 +1,26 @@
+/* 공통 버튼 */
+.oh-btn {
+  padding-left: 1rem;    /* px-4 */
+  padding-right: 1rem;
+  padding-top: 0.5rem;   /* py-2 */
+  padding-bottom: 0.5rem;
+  border-radius: 0.25rem; /* rounded */
+  color: #ffffff;         /* text-white */
+  font-weight: 500;       /* font-medium */
+}
+
+/* primary */
+.oh-btn--primary {
+  background-color: rgb(37 99 235);       /* bg-blue-600 */
+}
+.oh-btn--primary:hover {
+  background-color: rgb(29 78 216);       /* hover:bg-blue-700 */
+}
+
+/* secondary */
+.oh-btn--secondary {
+  background-color: rgb(75 85 99);        /* bg-gray-600 */
+}
+.oh-btn--secondary:hover {
+  background-color: rgb(55 65 81);        /* hover:bg-gray-700 */
+}
